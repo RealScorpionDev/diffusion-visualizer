@@ -3,7 +3,7 @@
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/diffusion-visualizer.git
+git clone https://github.com/RealScorpionDev/diffusion-visualizer.git
 cd diffusion-visualizer
 ```
 
