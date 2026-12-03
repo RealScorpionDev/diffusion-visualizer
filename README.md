@@ -36,3 +36,13 @@ Visit https://pytorch.org/get-started/locally/ for
 installation instructions.
 
 CPU inference is also supported.
+
+## Example Output
+
+### Diffusion Process
+
+![Diffusion Progress](Examples/diffusion_progress.png)
+
+### Final Generated Image
+
+![Generated Image](Examples/generated_image.png)
